@@ -3,6 +3,7 @@ const entrar = document.getElementById("entrar");
 const entrada = document.getElementById("entrada");
 const tocar = document.getElementById("tocar");
 const volume = document.getElementById("volume");
+const discoLink = document.getElementById("discoLink");
 
 musica.volume = Number(volume.value);
 
@@ -79,9 +80,11 @@ async function carregarPerfil() {
 
         if (data.listening_to_spotify) {
             capa.src = data.spotify.album_art_url;
+            discoLink.href = `https://open.spotify.com/track/${data.spotify.track_id}`;
             disco.style.display = "block";
         } else {
             disco.style.display = "none";
+            discoLink.removeAttribute("href");
         }
     } catch (erro) {
         console.error("Erro ao carregar o perfil:", erro);

@@ -26,20 +26,29 @@
     </video>
 
     <div id="caixa">
+    <div id="retangulo">
         <div class="perfil">
-            <img id="avatar" alt="Foto de perfil">
+
+            <div class="avatar-wrap">
+                <img id="avatar" alt="Foto de perfil">
+
+                <a id="discoLink" target="_blank" rel="noopener" title="Abrir no Spotify">
+                    <div class="disco" id="disco">
+                        <img id="capa" alt="Capa do álbum">
+                    </div>
+                </a>
+            </div>
+
             <div>
                 <h3 id="nome">Carregando...</h3>
                 <p id="status"></p>
                 <p id="personalizado"></p>
                 <p id="atividade"></p>
             </div>
-        </div>
 
-        <div class="disco" id="disco">
-            <img id="capa" alt="Capa do álbum">
         </div>
     </div>
+</div>
 
     <div id="player">
         <button id="tocar" aria-label="Play ou pause">
