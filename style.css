@@ -74,14 +74,14 @@ body {
     position: relative;
     z-index: 1;
     position: relative;
+    backdrop-filter: blur(2px);
 }
 #retangulo {
     width: 100%;                 
     height: 170px;
     box-sizing: border-box;
     padding: 16px;
-    background: rgba(161, 161, 161, 0.151);
-    border-radius: 8px;
+    
 }
 .avatar-wrap{
     position: relative;
@@ -174,10 +174,7 @@ body {
 .avatar-wrap:hover #discoLink {
     transform: translateY(40px);
 }
-disco:hover{
-    transform:scale(1.08);
-    transition:transform 0.2s;
-}
+
 #discoLink:hover .disco{
     transform:scale(1.08);
 }
@@ -299,4 +296,43 @@ disco:hover{
     border: 2px solid #333;
     border-radius: 50%;
     transform: translate(-50%, -50%);
+}
+.rede-social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(243, 243, 243, 0.178);
+    border: 1px solid #000;
+    border-radius: 10px;
+}
+.rede-social img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    filter: invert(1);
+}
+.informações {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 60px;
+    
+}
+#discord{
+    box-shadow: 0 0 20px #0124a3;
+    background: linear-gradient(135deg, #08289bc5, #265285);
+}
+#twitter{
+    box-shadow: 0 0 20px hsl(0, 0%, 100%);
+    background: linear-gradient(135deg, #000000dc, #edeff0a6);
+}
+#twitch{
+    box-shadow: 0 0 20px #6702ff;
+    background: linear-gradient(135deg, #671adb, #ce88d4ce);
+}
+#steam{
+    box-shadow: 0 0 20px #000c77;
+    background: linear-gradient(135deg, #00022e, #040552d5);
 }
