@@ -6,7 +6,6 @@ const volume = document.getElementById("volume");
 const discoLink = document.getElementById("discoLink");
 
 musica.volume = Number(volume.value);
-
 entrar.addEventListener("click", () => {
     musica.play().catch(erro => console.error("Erro ao tocar a música:", erro));
     entrada.classList.add("sumir");
@@ -16,11 +15,21 @@ tocar.addEventListener("click", () => {
     musica.paused ? musica.play() : musica.pause();
 });
 
-musica.addEventListener("play",  () => tocar.classList.add("tocando"));
-musica.addEventListener("pause", () => tocar.classList.remove("tocando"));
 
 volume.addEventListener("input", () => {
     musica.volume = Number(volume.value);
+});
+
+const outro = document.getElementById("outro");
+
+musica.addEventListener("play", () => {
+    tocar.classList.add("tocando");
+    outro.classList.add("tocando");
+});
+
+musica.addEventListener("pause", () => {
+    tocar.classList.remove("tocando");
+    outro.classList.remove("tocando");
 });
 
 const ID = "587327238509297679";
